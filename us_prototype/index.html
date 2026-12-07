@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sigma Protect homepage, combined direction</title>
 <link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
-<script src="./vendor/open-from-disk.js" data-key="fd57cfa4-4d73-4155-b364-8046728484cd" data-page="Homepage.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/open-from-disk.js" data-key="91b3044c-f2a2-4a2d-b61b-cfd3d1a3744d" data-page="Homepage.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
 <script src="./support.js"></script>
@@ -24,6 +25,25 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 .hero-card{position:absolute;width:256px}
 .hero-card-1{left:0;top:40px}
 .hero-card-2{right:32px;bottom:0}
+.m-menu{display:none}
+.m-menu summary::-webkit-details-marker{display:none}
+.m-head{position:relative}
+@media (max-width:760px){
+.m-desk{display:none !important}
+.m-menu{display:block}
+.m-head{padding:14px 20px !important}
+.m-hero{padding:32px 20px 64px !important}
+.m-h1{font-size:40px !important;line-height:1.08 !important}
+.m-lead{font-size:18px !important;margin-bottom:28px !important}
+.m-band{padding:32px 20px !important}
+.m-logos{gap:20px 32px !important}
+.m-sec{padding:64px 20px !important}
+.m-sec-b{padding:0 20px 64px !important}
+.m-h2{font-size:32px !important}
+.m-stat{font-size:40px !important}
+.m-quote{font-size:22px !important}
+.m-fam{height:300px !important;flex-basis:100% !important}
+}
 @media (max-width:640px){
 .hero-media{min-height:0;display:flex;flex-direction:column}
 .hero-video{position:relative;top:auto;right:auto;bottom:auto;left:auto;height:400px;order:2}
@@ -35,23 +55,30 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 </helmet>
 <div style="width: 100%; font-family: Figtree, system-ui, sans-serif">
 
-<header style="background: #16222B; padding: 20px 32px">
+<header class="m-head" style="background: #16222B; padding: 20px 32px">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="#" style="display: flex; align-items: baseline; gap: 4px; color: #fff; font-size: 28px; font-weight: 700; letter-spacing: 0.02em">Sigma Protect<span style="width: 8px; height: 8px; border-radius: 4px; background: #CC3366; display: inline-block"></span></a>
-<nav aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px">
+<nav class="m-desk" aria-label="Main" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 16px">
 <a href="Solutions.dc.html" style="color: #E6EAEE">Solutions</a><a href="Platform.dc.html" style="color: #E6EAEE">Platform</a><a href="#" style="color: #E6EAEE">Why Sigma Protect</a><a href="#" style="color: #E6EAEE">Trust Center</a><a href="#" style="color: #E6EAEE">Resources</a>
 </nav>
-<a href="RequestDemo.dc.html" style="background: {{accent}}; color: #fff; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">Request a demo</a>
+<details class="m-menu">
+<summary aria-label="Menu" style="list-style: none; width: 44px; height: 44px; border-radius: 22px; border: 1.5px solid #5B6B78; display: inline-flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg></summary>
+<nav aria-label="Main, mobile" style="position: absolute; left: 0; right: 0; top: 100%; background: #16222B; border-top: 1px solid #2A3640; padding: 8px 20px 24px; display: flex; flex-direction: column; z-index: 20">
+<a href="Solutions.dc.html" style="color: #E6EAEE; padding: 12px 0; font-size: 18px">Solutions</a><a href="Platform.dc.html" style="color: #E6EAEE; padding: 12px 0; font-size: 18px">Platform</a><a href="#" style="color: #E6EAEE; padding: 12px 0; font-size: 18px">Why Sigma Protect</a><a href="#" style="color: #E6EAEE; padding: 12px 0; font-size: 18px">Trust Center</a><a href="#" style="color: #E6EAEE; padding: 12px 0; font-size: 18px">Resources</a>
+<a href="RequestDemo.dc.html" style="margin-top: 12px; background: {{accent}}; color: #fff; padding: 14px 22px; border-radius: 999px; font-weight: 600; font-size: 16px; min-height: 48px; display: inline-flex; align-items: center; justify-content: center">Request a demo</a>
+</nav>
+</details>
+<a class="m-desk" href="RequestDemo.dc.html" style="background: {{accent}}; color: #fff; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 15px; min-height: 44px; display: inline-flex; align-items: center">Request a demo</a>
 </div>
 </header>
 
-<section style="background: #16222B; color: #fff; padding: 48px 32px 96px; position: relative; overflow: hidden">
+<section class="m-hero" style="background: #16222B; color: #fff; padding: 48px 32px 96px; position: relative; overflow: hidden">
 <img src="./assets/06bf969d834b225e51e669c543c6d15f.png" alt="" aria-hidden="true" style="position: absolute; left: 0; bottom: 0; width: 820px; max-width: 90%; height: auto; pointer-events: none; display: block">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 48px; align-items: center; position: relative">
 <div style="flex: 1 1 440px; min-width: 0">
 <p style="margin: 0 0 20px; font-size: 13px; letter-spacing: 0.14em; font-weight: 600; color: #4DA6D8">IDENTITY AND SCAM PROTECTION FOR FINANCIAL INSTITUTIONS</p>
-<h1 style="margin: 0 0 24px; font-size: 60px; line-height: 1.05; font-weight: 600; letter-spacing: -0.01em">Protection your customers can feel. Under your name.</h1>
-<p style="margin: 0 0 36px; font-size: 20px; line-height: 1.55; color: #C5CDD4; max-width: 520px">Sigma Protect provides complete identity and scam protection programs for banks, credit unions, insurers and fintechs. Monitoring and alerts, scam checks before customers act, and specialists who restore what's been taken.</p>
+<h1 class="m-h1" style="margin: 0 0 24px; font-size: 60px; line-height: 1.05; font-weight: 600; letter-spacing: -0.01em">Protection your customers can feel. Under your name.</h1>
+<p class="m-lead" style="margin: 0 0 36px; font-size: 20px; line-height: 1.55; color: #C5CDD4; max-width: 520px">Sigma Protect provides complete identity and scam protection programs for banks, credit unions, insurers and fintechs. Monitoring and alerts, scam checks before customers act, and specialists who restore what's been taken.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 14px">
 <a href="RequestDemo.dc.html" style="background: {{accent}}; color: #fff; padding: 16px 28px; border-radius: 999px; font-weight: 600; font-size: 17px; min-height: 48px; display: inline-flex; align-items: center">Request a demo</a>
 <a href="Platform.dc.html" style="border: 1.5px solid #5B6B78; color: #fff; padding: 16px 28px; border-radius: 999px; font-weight: 600; font-size: 17px; min-height: 48px; display: inline-flex; align-items: center">See how it works</a>
@@ -80,10 +107,10 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 </div>
 </section>
 
-<section style="padding: 40px 32px; border-bottom: 1px solid #E6EAEE">
+<section class="m-band" style="padding: 40px 32px; border-bottom: 1px solid #E6EAEE">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
 <p style="margin: 0; font-size: 15px; color: #5F6B76; flex: 0 1 240px">Protecting customers at leading North American financial institutions</p>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px 48px">
+<div class="m-logos" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px 48px">
 <img src="./assets/5127749ff720117d53cb1abe43290f4d.png" alt="TD Bank" style="height: 44px; width: auto; display: block; filter: grayscale(1); opacity: 0.7">
 <img src="./assets/1ff347b533217bfcf2c97b80d10dc945.png" alt="RBC Royal Bank" style="height: 50px; width: auto; display: block; filter: grayscale(1); opacity: 0.7">
 <img src="./assets/ba65fdda5fddee8d9e217e6269a1b2e4.png" alt="BMO" style="height: 34px; width: auto; display: block; filter: grayscale(1); opacity: 0.7">
@@ -94,9 +121,9 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 </div>
 </section>
 
-<section style="padding: 112px 32px">
+<section class="m-sec" style="padding: 112px 32px">
 <div style="max-width: 1280px; margin: 0 auto">
-<h2 style="margin: 0 0 16px; font-size: 44px; line-height: 1.1; font-weight: 600; max-width: 760px">Everything your customers need to stay ahead of fraud</h2>
+<h2 class="m-h2" style="margin: 0 0 16px; font-size: 44px; line-height: 1.1; font-weight: 600; max-width: 760px">Everything your customers need to stay ahead of fraud</h2>
 <p style="margin: 0 0 56px; font-size: 19px; line-height: 1.55; color: #5F6B76; max-width: 640px">Choose the protections that fit your customers. Each one is ready to launch in your brand.</p>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 20px">
 <div style="border: 1px solid #E6EAEE; border-radius: 20px; padding: 28px; background: #fff; height: 100%">
@@ -134,13 +161,13 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 </div>
 </section>
 
-<section style="background: #F4F6F8; padding: 112px 32px; position: relative; overflow: hidden">
+<section class="m-sec" style="background: #F4F6F8; padding: 112px 32px; position: relative; overflow: hidden">
 <img src="./assets/0fcd6f0c6a180dff5a8c5fd885f89b6d.png" alt="" aria-hidden="true" style="position: absolute; right: 0; top: 0; width: 420px; max-width: 60%; height: auto; pointer-events: none; display: block">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 64px; align-items: center; position: relative">
-<img src="./assets/b87f771c2e3d06da529d2aed41601945.jpg" alt="A young woman and her mother smiling at a phone together on the sofa" style="flex: 1 1 480px; min-width: 0; height: 460px; border-radius: 28px; object-fit: cover; object-position: 40% center; display: block">
+<img src="./assets/b87f771c2e3d06da529d2aed41601945.jpg" alt="A young woman and her mother smiling at a phone together on the sofa" class="m-fam" style="flex: 1 1 480px; min-width: 0; height: 460px; border-radius: 28px; object-fit: cover; object-position: 40% center; display: block">
 <div style="flex: 1 1 440px; min-width: 0">
 <p style="margin: 0 0 16px; font-size: 13px; letter-spacing: 0.14em; font-weight: 600; color: #2F7FB0">REAL PEOPLE WHEN IT MATTERS</p>
-<h2 style="margin: 0 0 20px; font-size: 40px; line-height: 1.12; font-weight: 600">Catch scams before the money moves. A real person if it already has.</h2>
+<h2 class="m-h2" style="margin: 0 0 20px; font-size: 40px; line-height: 1.12; font-weight: 600">Catch scams before the money moves. A real person if it already has.</h2>
 <p style="margin: 0 0 16px; font-size: 18px; line-height: 1.6; color: #45535F">If identity theft happens, your customer works with a restoration specialist who helps make the calls, file the disputes and handle the paperwork until it's resolved.</p>
 <p style="margin: 0 0 24px; font-size: 18px; line-height: 1.6; color: #45535F">With Trusted Contacts, a son or daughter gets a heads-up when a parent may need help with an alert. The whole family sees your institution looking out for them.</p>
 <a href="Platform.dc.html" style="font-size: 17px; font-weight: 600; color: #CC3366">How Trusted Contacts work →</a>
@@ -148,27 +175,27 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 </div>
 </section>
 
-<section style="padding: 112px 32px">
+<section class="m-sec" style="padding: 112px 32px">
 <div style="max-width: 1280px; margin: 0 auto">
 <h2 class="sr-only">A track record partners rely on</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; margin-bottom: 32px">
-<div><div style="font-size: 52px; font-weight: 600; color: #16222B">10+</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">years protecting customers</p></div>
-<div><div style="font-size: 52px; font-weight: 600; color: #16222B">[X.X]M</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">people protected</p></div>
-<div><div style="font-size: 52px; font-weight: 600; color: #16222B">12</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">financial institution partners</p></div>
-<div><div style="font-size: 52px; font-weight: 600; color: #16222B">SOC 2 Type 2</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">independently audited security controls</p></div>
+<div><div class="m-stat" style="font-size: 52px; font-weight: 600; color: #16222B">10+</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">years protecting customers</p></div>
+<div><div class="m-stat" style="font-size: 52px; font-weight: 600; color: #16222B">[X.X]M</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">people protected</p></div>
+<div><div class="m-stat" style="font-size: 52px; font-weight: 600; color: #16222B">12</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">financial institution partners</p></div>
+<div><div class="m-stat" style="font-size: 52px; font-weight: 600; color: #16222B">SOC 2 Type 2</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">independently audited security controls</p></div>
 </div>
 <p style="margin: 0 0 64px; font-size: 15px; color: #5F6B76">Covered in Javelin's 2026 B2B Identity Protection Services Vendor Scorecard.</p>
 <figure style="margin: 0; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; border-top: 1px solid #E6EAEE; padding-top: 64px">
 <div role="img" aria-label="Portrait placeholder" style="width: 120px; height: 120px; border-radius: 60px; background: #DDE4EA; flex: 0 0 auto"></div>
 <div style="flex: 1 1 520px; min-width: 0; max-width: 960px">
-<blockquote style="margin: 0 0 20px; font-size: 28px; line-height: 1.35; font-weight: 500">"[Real quote from a partner executive, 25–40 words.]"</blockquote>
+<blockquote class="m-quote" style="margin: 0 0 20px; font-size: 28px; line-height: 1.35; font-weight: 500">"[Real quote from a partner executive, 25–40 words.]"</blockquote>
 <figcaption style="font-size: 15px; color: #5F6B76">[Name], [Title], [Partner institution]</figcaption>
 </div>
 </figure>
 </div>
 </section>
 
-<section style="padding: 0 32px 112px">
+<section class="m-sec-b" style="padding: 0 32px 112px">
 <div style="max-width: 1280px; margin: 0 auto; border-top: 1px solid #E6EAEE; padding-top: 64px">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 28px">
 <div><h2 style="margin: 0 0 6px; font-size: 28px; line-height: 1.2; font-weight: 600">Three ways to connect</h2><p style="margin: 0; font-size: 16px; color: #5F6B76">Choose how Sigma Protect shows up in your app or online banking.</p></div>
@@ -204,11 +231,11 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 </div>
 </section>
 
-<section id="demo" style="background: #16222B; color: #fff; padding: 96px 32px; position: relative; overflow: hidden">
+<section id="demo" class="m-sec" style="background: #16222B; color: #fff; padding: 96px 32px; position: relative; overflow: hidden">
 <img src="./assets/edc8defab1d4420a96b158f0ad99c86c.png" alt="" aria-hidden="true" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; pointer-events: none; display: block">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px; align-items: center; justify-content: space-between; position: relative">
 <div style="flex: 1 1 520px">
-<h2 style="margin: 0 0 12px; font-size: 44px; line-height: 1.1; font-weight: 600">See what your customers will see.</h2>
+<h2 class="m-h2" style="margin: 0 0 12px; font-size: 44px; line-height: 1.1; font-weight: 600">See what your customers will see.</h2>
 <p style="margin: 0; font-size: 19px; color: #C5CDD4">A 30-minute walkthrough of the customer app, how a launch works and what partners have seen.</p>
 </div>
 <a href="RequestDemo.dc.html" style="background: {{accent}}; color: #fff; padding: 18px 32px; border-radius: 999px; font-weight: 600; font-size: 18px; min-height: 52px; display: inline-flex; align-items: center">Request a demo</a>
@@ -242,4 +269,3 @@ accent: this.props.accent ?? '#CC3366'
 </script>
 </body>
 </html>
-
