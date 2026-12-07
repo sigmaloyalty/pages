@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sigma Protect homepage, combined direction</title>
 <link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
-<script src="./vendor/open-from-disk.js" data-key="91b3044c-f2a2-4a2d-b61b-cfd3d1a3744d" data-page="Homepage.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/open-from-disk.js" data-key="22167d53-f67f-4f1e-b3f9-9e7e3aaa956c" data-page="Homepage.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
 <script src="./vendor/react.js"></script>
 <script src="./vendor/react-dom.js"></script>
 <script src="./support.js"></script>
@@ -36,7 +36,9 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 .m-h1{font-size:40px !important;line-height:1.08 !important}
 .m-lead{font-size:18px !important;margin-bottom:28px !important}
 .m-band{padding:32px 20px !important}
-.m-logos{gap:20px 32px !important}
+.m-band-label{flex:1 1 100% !important;text-align:center}
+.m-logos{display:grid !important;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 20px !important;align-items:center;justify-items:center;width:100%}
+.m-logos img{height:auto !important;width:auto !important;max-width:100%;max-height:36px}
 .m-sec{padding:64px 20px !important}
 .m-sec-b{padding:0 20px 64px !important}
 .m-h2{font-size:32px !important}
@@ -109,7 +111,7 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 
 <section class="m-band" style="padding: 40px 32px; border-bottom: 1px solid #E6EAEE">
 <div style="max-width: 1280px; margin: 0 auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px">
-<p style="margin: 0; font-size: 15px; color: #5F6B76; flex: 0 1 240px">Protecting customers at leading North American financial institutions</p>
+<p class="m-band-label" style="margin: 0; font-size: 15px; color: #5F6B76; flex: 0 1 240px">Protecting customers at leading North American financial institutions</p>
 <div class="m-logos" style="display: flex; flex-wrap: wrap; align-items: center; gap: 28px 48px">
 <img src="./assets/5127749ff720117d53cb1abe43290f4d.png" alt="TD Bank" style="height: 44px; width: auto; display: block; filter: grayscale(1); opacity: 0.7">
 <img src="./assets/1ff347b533217bfcf2c97b80d10dc945.png" alt="RBC Royal Bank" style="height: 50px; width: auto; display: block; filter: grayscale(1); opacity: 0.7">
@@ -179,10 +181,10 @@ a{color:#16222B;text-decoration:none}a:hover{color:#CC3366}
 <div style="max-width: 1280px; margin: 0 auto">
 <h2 class="sr-only">A track record partners rely on</h2>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 32px; margin-bottom: 32px">
-<div><div class="m-stat" style="font-size: 52px; font-weight: 600; color: #16222B">10+</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">years protecting customers</p></div>
-<div><div class="m-stat" style="font-size: 52px; font-weight: 600; color: #16222B">[X.X]M</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">people protected</p></div>
-<div><div class="m-stat" style="font-size: 52px; font-weight: 600; color: #16222B">12</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">financial institution partners</p></div>
-<div><div class="m-stat" style="font-size: 52px; font-weight: 600; color: #16222B">SOC 2 Type 2</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">independently audited security controls</p></div>
+<div><div class="m-stat" style="font-size: 52px; white-space: nowrap; font-weight: 600; color: #16222B">10+</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">years protecting customers</p></div>
+<div><div class="m-stat" style="font-size: 52px; white-space: nowrap; font-weight: 600; color: #16222B">[X.X]M</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">people protected</p></div>
+<div><div class="m-stat" style="font-size: 52px; white-space: nowrap; font-weight: 600; color: #16222B">12</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">financial institution partners</p></div>
+<div><div class="m-stat" style="font-size: 52px; white-space: nowrap; font-weight: 600; color: #16222B">SOC 2</div><p style="margin: 6px 0 0; font-size: 16px; color: #5F6B76">Type 2 audited security controls</p></div>
 </div>
 <p style="margin: 0 0 64px; font-size: 15px; color: #5F6B76">Covered in Javelin's 2026 B2B Identity Protection Services Vendor Scorecard.</p>
 <figure style="margin: 0; display: flex; flex-wrap: wrap; gap: 40px; align-items: flex-start; border-top: 1px solid #E6EAEE; padding-top: 64px">
