@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>SLG demo</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="/assets/slg/favicon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/slg/favicon-32.png">
+  <link rel="apple-touch-icon" href="/assets/slg/favicon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/brand.css">
+  <link rel="stylesheet" href="/assets/shell.css">
+</head>
+<body class="shell">
+  <header class="bar" role="banner">
+    <div class="bar-brand">
+      <img src="/assets/slg/slg-bean-white.svg" alt="" width="29" height="24">
+      <span>SLG <b>demo</b></span>
+    </div>
+    <nav class="tabs" role="tablist" aria-label="Demo sections">
+      <button role="tab" data-tab="portal" aria-selected="true">Portal</button>
+      <button role="tab" data-tab="verify" aria-selected="false" title="Plays the person being checked">ID Check</button>
+      <button role="tab" data-tab="inbox" aria-selected="false">Inbox <span class="badge" id="inbox-badge" hidden></span></button>
+      <button role="tab" data-tab="device" aria-selected="false" title="Jordan's phone: Messages and the ID Assist app">Device <span class="badge" id="device-badge" hidden></span></button>
+    </nav>
+    <div class="bar-actions">
+      <span class="who" id="who"></span>
+      <label class="bar-brand-pick" title="ID Check screens and emails in English or French (the rest of the demo stays in English)">
+        <span>Language</span><select class="bar-btn" id="lang-select"><option value="en">English</option><option value="fr">Français</option></select>
+      </label>
+      <label class="bar-brand-pick" id="brand-pick" hidden title="Show the demo in a client's brand or in ID Assist's">
+        <span>Brand</span><select class="bar-btn" id="brand-select"></select>
+      </label>
+      <button class="bar-btn" id="mode-btn" title="Switch between an existing member and a brand-new member"></button>
+      <button class="bar-btn danger" id="reset-btn" title="Restore the demo data">Reset</button>
+    </div>
+  </header>
+
+  <main class="stage">
+    <iframe data-section="portal" src="/sections/portal/" title="Member portal"></iframe>
+    <iframe data-section="verify" src="/sections/verify/" title="ID Check (the person being checked)" hidden></iframe>
+    <iframe data-section="inbox" src="/sections/inbox/" title="Email inbox" hidden></iframe>
+    <iframe data-section="device" src="/sections/device/" title="Jordan's phone" hidden></iframe>
+  </main>
+
+  <dialog id="confirm-dialog">
+    <form method="dialog">
+      <h3 id="confirm-title"></h3>
+      <p id="confirm-body"></p>
+      <div class="dialog-actions">
+        <button value="cancel" class="btn btn-secondary">Cancel</button>
+        <button value="ok" class="btn btn-primary" id="confirm-ok">OK</button>
+      </div>
+    </form>
+  </dialog>
+
+  <script type="module" src="/assets/shell.js"></script>
+  <script type="module" src="/assets/phones.js"></script>
+</body>
+</html>
